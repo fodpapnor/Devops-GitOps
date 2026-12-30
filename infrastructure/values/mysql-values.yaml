@@ -3,7 +3,7 @@ architecture: standalone
 auth:
   existingSecret: mysql-credentials
   database: sql_lab
-  username: sql_user
+  username: sql_user1
 
 primary:
   persistence:
