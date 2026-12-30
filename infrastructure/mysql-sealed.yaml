@@ -2,7 +2,7 @@ apiVersion: bitnami.com/v1alpha1
 kind: SealedSecret
 metadata:
   name: mysql-credentials
-  namespace: database-mysql
+  namespace: database
 spec:
   encryptedData:
     mysql-password: AgAV3TVyG/LLGxbHpPL1UefrDva4U5CzwAzKyqoKR0QU4riIAjleTTG5kzgUc1z/+Vtfb8sgxb/qvzuKWqAnQo6MZCQI4x5x+qLRvX8JLSBr2zr070pNZ0fpeOJFD2eU8rTrzlavmBRdEkSjfBOoYCERa1c7mQt1/mTAtRbmFnt5o2SsJwxJfIEiyMObRLEtHWndq4Ce87+30nlco96dlTNbIvEFX3ctD/OEiuSxuzS1HR9LN9UfQb04RAdfamBdeTz8H0rKDMEQeUFiiZOI+q3rCKEcOiC0g2XfVUfUqLbojzSqnZni6nK40cXA8zYR8TZ79LsBQg71lDEV2njtnNo8wYJu2bCWNmb5SAov4N80SWe7qTNED9U6r1isho8MGIG/dwucEx+HXJPPMCV4tsI+6RDTM0ouI0Fnr0EDlmW2kb0SnTTzzaj7sFbr0SBdHGY80ANmOexEsLi9So8Y3//K2p6z07dGcCDBR/uUDN+oJM91mrQAH3tRyh26k8x6z34d0HF1qy1KUswrFjNXtl/V42HegqQwxeeTL8+mXpGYDmOkjTMd+jCh0PM5tKn3UprNZ4p3k+K0vCbey+lsQay1DumvuzdBmjY9Wba96toFtFzp+vDgWPF0BUU3Q5PPrV7rx+aBS/LLf87l4uLIRZ2Jb1N+Ew9JkLBaLlQb9lswMAvWOyIieatz5QFt0yqFyk0g7S3UngGv5bV5KXCj3TsluiAAmw==
@@ -10,4 +10,4 @@ spec:
   template:
     metadata:
       name: mysql-credentials
-      namespace: database-mysql
+      namespace: database
