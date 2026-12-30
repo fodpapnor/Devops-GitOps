@@ -1,18 +1,18 @@
 apiVersion: argoproj.io/v1alpha1
 kind: Application
 metadata:
-  name: postgres
+  name: mysql-01
   namespace: argocd
 spec:
   project: default
 
   sources:
     - repoURL: https://charts.bitnami.com/bitnami
-      chart: postgresql
-      targetRevision: 18.2.9
+      chart: mysql
+      targetRevision: 14.0.3
       helm:
         valueFiles:
-         - $values/infrastructure/values/postgres-values.yaml
+         - $values/infrastructure/values/mysql-values.yaml
 
     - repoURL: https://github.com/fodpapnor/Devops-GitOps.git
       targetRevision: main
